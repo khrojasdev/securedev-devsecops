@@ -9,4 +9,4 @@ click==8.5.1
 blinker==1.9.0
 prometheus-client==0.26.0
 gunicorn==27.0.1
-packaging==26.3
+packaging==26.4
